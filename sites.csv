@@ -1,0 +1,18 @@
+name,label,department,facility_name
+bergs_mills,Bergs Mills Facility ,WPO,Bergs Mill
+calaveras,Calaveras Facility ,WPO,Calaveras
+euclid,Euclid Building,Administration,Euclid
+guenther,Guenther Building,Administration,Guenther
+helton_nature_park,Helton Nature Park ,WPO,Helton
+kenedy,Kenedy Facility ,WPO,Karnes County
+martinez_ii_coll,Martinez II Collection,Utilities,Martinez II
+martinez_ii_main_bldg,Martinez II Main Building,Utilities,Martinez II
+martinez_ii_maint,Martinez II Maintenance ,Utilities,Martinez II
+martinez_ii_oper,Martinez II Operations,Utilities,Martinez II
+martinez_ii_treat,Martinez II Treatment Plant,Utilities,Martinez II
+matrinez_iv_treat,Martinez IV Building/Treatment Plant,Utilities,Martinez IV
+mroc,MROC Facility ,WPO,Mission Reach
+salitrillo_treat,Salitrillo Building/Treatment Plant,Utilities,Salatrillo
+spc_park,San Pedro Creek Culture Park ,WPO,San Pedro Creek
+upper_martinez,Upper Martinez Building/Treatment Plant,Utilities,Upper Martinez
+uroc,UROC Facility ,WPO,Urban Reach
